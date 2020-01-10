@@ -7,6 +7,7 @@ To enable stanza code-completion, simply create or open a Splunk .conf file (lik
 
 ## Setting Completion
 To enable setting code-completion, start typing text on a line under a stanza or press `ctrl` + `spacebar` to display available settings for the current stanza.  Documentation about these settings will also be displayed.
+
 [[images/setting.gif]]
 
 ## Stanza Folding
