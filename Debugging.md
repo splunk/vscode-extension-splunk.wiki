@@ -8,4 +8,6 @@ User generated Python code running in Splunk Enterprise can be debugged using Vi
 
 # Splunk Configuration
 
+debug.conf
+
 # Debugging on Visual Studio Code
