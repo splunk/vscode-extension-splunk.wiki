@@ -22,3 +22,9 @@ Unfold All:
 * Mac: <kbd>⌘</kbd> + <kbd>k</kbd> + <kbd>j</kbd>
 
 [[images/folding.gif]]
+
+## Linting
+[Linting](https://en.wikipedia.org/wiki/Lint_%28software%29) is the process of running a program that will analyze code for potential errors.  This extension compares stanzas and settings to the spec files to call attention to potential errors.
+
+[[images/lint.gif]]
+
