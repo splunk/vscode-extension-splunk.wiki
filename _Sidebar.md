@@ -1,4 +1,3 @@
-[[images/icon.png]]
 > [[Home]]  
 
 > [[Extension Settings]]  
