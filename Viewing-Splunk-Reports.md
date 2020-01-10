@@ -7,4 +7,5 @@ It is possible to view Splunk visualizations in Visual Studio Code without leavi
 * On the report to be embedded, choose `Edit` -> `Embed`
 * Click the `Enable Embedding` button.
 
+[[images/enable_embedding.gif]]
 
