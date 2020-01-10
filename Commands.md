@@ -21,3 +21,5 @@ For more information, refer the the [extension settings](https://github.com/splu
 * `>Splunk: Run Saved Search` + <kbd>Enter</kbd>
 * Choose a saved search from the dropdown menu
 * Results will be written to the `OUTPUT` console
+
+[[images/saved_search_palette.gif]]
