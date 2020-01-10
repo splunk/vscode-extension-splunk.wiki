@@ -1,7 +1,4 @@
-### [[Home]]
-
-***
-
+[[Home]]  
 [[Create Projects from Templates]]  
 [[Extension Settings]]  
 [[Viewing Splunk Reports]]  
