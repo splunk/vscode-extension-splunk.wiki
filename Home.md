@@ -4,3 +4,4 @@ The Visual Studio Code Extension for Splunk helps developers create, test, and d
 
 # Wiki contents
 * [Extension Settings](https://github.com/splunk/vscode-extension-splunk/wiki/Extension-Settings) - details on custom Splunk settings for Visual Studio Code.
+* [Working with .conf files](https://github.com/splunk/vscode-extension-splunk/wiki/Working-with-.conf-files) - features available when editing Splunk .conf files
