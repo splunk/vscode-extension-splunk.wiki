@@ -1,3 +1,3 @@
-[[Home]]
+# [[Home]]
 
-[[Create Projects from Templates]]
+# [[Create Projects from Templates]]
