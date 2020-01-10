@@ -1,4 +1,4 @@
-This extension includes commands to create project template scaffolding.
+This extension includes commands to create project template scaffolding.  Everything is set up for you automatically (including any post-build scripts) so you can get to creating easily.
 
 # Create a Custom Visualization
 
