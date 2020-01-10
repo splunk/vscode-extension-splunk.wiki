@@ -1,5 +1,5 @@
 [[Home]]  
-[[Create Projects from Templates]]  
 [[Extension Settings]]  
+[[Working with .conf files]]  
 [[Viewing Splunk Reports]]  
-[[Working with .conf files]]
+[[Create Projects from Templates]]  
