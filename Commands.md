@@ -23,3 +23,19 @@ For more information, refer the the [extension settings](https://github.com/splu
 * Results will be written to the `OUTPUT` console
 
 [[images/saved_search_palette.gif]]
+
+## Running a Saved Search via the Activity Bar
+
+### Prerequisites
+* Configure the `Splunk REST URL` setting in Visual Studio Code
+* Configure the `Token` setting in Visual Studio Code
+* `Enable Splunk Explorer` setting Visual Studio Code is enabled 
+
+For more information, refer the the [extension settings](https://github.com/splunk/vscode-extension-splunk/wiki/Extension-Settings) page.
+
+### Procedure
+* Select the Splunk Explorer item in the activity bar
+* Expand Saved Searches
+* Click the search icon
+
+[[images/saved_search_activity_bar.gif]]
