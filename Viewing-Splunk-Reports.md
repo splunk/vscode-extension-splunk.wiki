@@ -19,4 +19,4 @@ Note: it is not necessary to use the generated HTML
 
 [[images/embedded_view.gif]]
 
-
+Note: this view will refresh based on the `View Refresh Interval` in the [settings](https://github.com/splunk/vscode-extension-splunk/wiki/Extension-Settings).
