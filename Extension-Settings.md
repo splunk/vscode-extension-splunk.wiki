@@ -1,10 +1,10 @@
 This extension introduces the following settings in Visual Studio Code:
 
 ## Spec File Settings
-* **File Path** (optional) - path to custom Splunk .spec
+* `File Path` (optional) - path to custom Splunk .spec
     * The extension reads Splunk .spec files to provide IntelliSense code-code completion and Linting.
     * Copies of Splunk 7.3 and 8.0 .spec files are shipped with the extension.
-* **File Version** - this setting is ignored if a Spec File Path is provided.
+* `File Version` - this setting is ignored if a Spec File Path is provided.
 
 ## Command Settings
 * `Splunk REST URL` - used to communicate to the Splunk REST API.
