@@ -2,7 +2,23 @@ This extension introduces several useful features for working with Splunk .conf 
 
 ## Stanza Completion
 To enable stanza code-completion, simply create or open a Splunk .conf file (like inputs.conf for example).  When you type a `[` character, all valid stanza for the current text file will be displayed.
+[[images/stanza.png]]
 
 ## Setting Completion
+To enable setting code-completion, start typing text on a line under a stanza or press `ctrl` + `spacebar` to display available settings for the current stanza.  Documentation about these settings will also be displayed.
+[[images/setting.png]]
+
 ## Stanza Folding
-## Activation
+When working with long files, stanzas can be collapsed for easier viewing.  To collapse/expand all stanza, use the following shortcuts:
+
+Fold All:
+
+* Windows: <kbd>Ctrl</kbd> + <kbd>k</kbd> + <kbd>0</kbd>
+* Mac: <kbd>⌘</kbd> + <kbd>k</kbd> + <kbd>0</kbd>
+
+Unfold All:
+
+* Windows: <kbd>Ctrl</kbd> + <kbd>k</kbd> + <kbd>j</kbd>
+* Mac: <kbd>⌘</kbd> + <kbd>k</kbd> + <kbd>j</kbd>
+
+[[images/folding.gif]]
