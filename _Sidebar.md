@@ -1,5 +1,6 @@
 #### [[Home]] 
-* [[Extension Settings]]   
+* [[Extension Settings]]
+* [[Commands]]
 * [[Working with .conf files]] 
 * [[Debugging]]  
 * [[Viewing Splunk Reports]]  
