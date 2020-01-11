@@ -5,6 +5,7 @@ This extension introduces the following settings in Visual Studio Code:
     * The extension reads Splunk .spec files to provide IntelliSense code-code completion and Linting.
     * Copies of Splunk 7.3 and 8.0 .spec files are shipped with the extension.
 * `File Version` - this setting is ignored if a Spec File Path is provided.
+* `Trim Equal Sign Whitespace` - when auto-completing settings, trim whitespace around the '=' sign. For example, key = value will become key=value.
 
 ## Command Settings
 * `Splunk REST URL` - used to communicate to the Splunk REST API.
