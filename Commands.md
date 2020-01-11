@@ -16,7 +16,6 @@ Commands can be accessed via the Command palette.  Some commands are also availa
 * `splunk.savedSearches.refresh` - requests Saved searches from the configured Splunk instance
 * `splunk.new.modviz` - creates scaffolding for a Splunk custom visualization
 * `splunk.new.command` - creates scaffolding for a Splunk custom search command
-* `splunk.embeddedReport.show` - shows a Splunk embedded report in a Visual Studio Code panel
 
 ## Running a Saved Search via the Command Palette
 
