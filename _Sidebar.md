@@ -1,6 +1,7 @@
 #### [[Home]] 
 * [[Extension Settings]]
 * [[Commands]]
-* [[Working with .conf files]] 
+* [[Working with .conf files]]
+* [[Debugging]]
 * [[Viewing Splunk Reports]]  
 * [[Create Projects from Templates]]  
