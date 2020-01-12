@@ -5,5 +5,6 @@
 * [[Debugging]]
   * [[Remote Debugging using SSH]]
   * [[Debugger Options]]
+  * [[Splunk SDK IntelliSense]]
 * [[Viewing Splunk Reports]]  
 * [[Create Projects from Templates]]  
