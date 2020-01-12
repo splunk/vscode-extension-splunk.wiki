@@ -26,7 +26,7 @@ The following is an example for a custom search command:
 
 Visual Studio Code will provide IntelliSense for the SDK
 
-[[images//sdk-python.gif]]
+[[images/sdk-python.gif]]
 
 # Splunk Enterprise JavaScript SDK IntelliSense
 
