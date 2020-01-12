@@ -16,7 +16,7 @@ Technically these things can run on the same logical machine; however, Visual St
 
 Each component requires specific software.  The workstation running Visual Studio Code requires the Visual Studio Code Splunk extension.  The server running Splunk Enterprise requires the Visual Studio Code Supporting Add-on for Splunk.
 
-[[images/debug_logical.png]]
+[[images/vscode-components.png]]
 
 
 # Splunk Configuration
