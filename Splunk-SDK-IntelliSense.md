@@ -32,6 +32,10 @@ Visual Studio Code will provide IntelliSense for the SDK
 
 ## Getting Started
 
+A comprehensive guide to getting started with the Splunk Enterprise JavaScript SDK is available at [dev.splunk.com](https://dev.splunk.com/enterprise/docs/javascript/sdk-javascript/gettingstartedsdkjavascript) including installation instructions, documentation, and examples.
+
+
+
 ### Install Visual Studio Code Debugger for Google Chrome (optional)
 
 The [Visual Studio Code debugger extension for Google Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) allows you to debug your JavaScript code in the Google Chrome browser, or other targets that support the Chrome DevTools Protocol.
