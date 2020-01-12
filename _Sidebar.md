@@ -4,5 +4,6 @@
 * [[Working with .conf files]]
 * [[Debugging]]
   * [[Remote Debugging using SSH]]
+  * [[Debugger Options]]
 * [[Viewing Splunk Reports]]  
 * [[Create Projects from Templates]]  

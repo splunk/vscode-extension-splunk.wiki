@@ -29,7 +29,7 @@ The Remote SSH extension, which is installed by the Visual Studio Code Splunk Ex
 
 Choose the Remote-SSH: Connect to Host command.
 
-[[images/remote-ssh_connect_host]]
+[[images/remote-ssh_connect_host.png]]
 
 Specify the `username@hostname` where username is the `username` associated with the SSH key, and `hostname` is the remote Splunk instance.
 
@@ -51,7 +51,7 @@ Type in the path to your Splunk app location and click the OK button
 
 By default, the Python extension is not enabled for SSH. Click the Extensions button (1) in the Activity bar on the left, and then click the Install in SSH button (2) for the Python extension.
 
-[[images//SSH_python_enable.png]]
+[[images/SSH_python_enable.png]]
 
 You can now debug using the same techniques as if you were connected locally.
 
