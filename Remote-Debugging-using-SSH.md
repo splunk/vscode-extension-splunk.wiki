@@ -51,7 +51,7 @@ Type in the path to your Splunk app location and click the OK button
 
 By default, the Python extension is not enabled for SSH. Click the Extensions button (1) in the Activity bar on the left, and then click the Install in SSH button (2) for the Python extension.
 
-[[images//SSH_python_enable.png]]
+[[images/SSH_python_enable.png]]
 
 You can now debug using the same techniques as if you were connected locally.
 
