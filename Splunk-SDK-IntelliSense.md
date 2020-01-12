@@ -26,7 +26,8 @@ The following is an example for a custom search command:
 
 Visual Studio Code will provide IntelliSense for the SDK
 
-[[images/sdk-python.gif]]
+[[images/sdk-python-is.gif]]
+
 
 # Splunk Enterprise JavaScript SDK IntelliSense
 
@@ -34,7 +35,19 @@ Visual Studio Code will provide IntelliSense for the SDK
 
 A comprehensive guide to getting started with the Splunk Enterprise JavaScript SDK is available at [dev.splunk.com](https://dev.splunk.com/enterprise/docs/javascript/sdk-javascript/gettingstartedsdkjavascript) including installation instructions, documentation, and examples.
 
+## Adding the Splunk Enterprise JavaScript SDK to your Project
 
+The Splunk Enterprise JabaScript SDK can be used client-side (browser) or server-side (node). The following is an example for server-side:
+
+Install:
+
+    npm install splunk-sdk
+
+Use:
+
+    var splunkjs = require('splunk-sdk');
+
+[[images/sdk-js-is.gif]]
 
 ### Install Visual Studio Code Debugger for Google Chrome (optional)
 
