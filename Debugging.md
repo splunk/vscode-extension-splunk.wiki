@@ -25,6 +25,12 @@ Next, start the component you want to debug on the Splunk Enterprise server.  Fo
 
 Finally, start the debugger in Visual Studio Code.  This will attach Visual Studio Code to the running process in Splunk Enterprise and enable a familiar debug experience.
 
+# Splunk Enterprise to Visual Studio Code Connection Methods
+
+Visual Studio Code needs network connectivity to Splunk Enterprise in order to enable debugging.  This connectivity can be done with an IP address and port number, or you can use SSH to connect.  Using SSH for debugging simplifies things when Splunk is running in on a cloud provide while Visual Studio Code is runs on a workstation elsewhere.  In either case, the debug workflow is the same.
+
+[[Debugging with Network Connectivity]] 
+
 # Debug Walkthrough
 
 ## Modifying your code
