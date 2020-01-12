@@ -29,7 +29,7 @@ The Remote SSH extension, which is installed by the Visual Studio Code Splunk Ex
 
 Choose the Remote-SSH: Connect to Host command.
 
-[[images/remote-ssh_connect_host]]
+[[images/remote-ssh_connect_host.png]]
 
 Specify the `username@hostname` where username is the `username` associated with the SSH key, and `hostname` is the remote Splunk instance.
 
