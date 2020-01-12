@@ -1,5 +1,7 @@
 Several options are available to control how the debugger launches on the Splunk Enterprise side.
 
+***
+
 **enable_debugging**( _address=0.0.0.0, port, timeout=25, updateDebugConfig=True_ )
 
 * _address_: Splunk Enterprise server address that can accept incoming connections while the code to debug is running.
@@ -10,6 +12,8 @@ Several options are available to control how the debugger launches on the Splunk
   * Default: 25
 * _updateDebugConfig_: (boolean) whether to automatically create or update the VS Code debug configuration in your Splunk configuration.
   * Default: True
+
+***
 
 # Configure debugging with debug.conf
 
