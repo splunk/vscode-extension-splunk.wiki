@@ -1,7 +1,7 @@
-This extension introduces several useful features for working with Splunk .conf files
+This extension introduces several useful features for working with Splunk Enterprise .conf files.
 
 ## Stanza Completion
-To enable stanza code-completion, simply create or open a Splunk .conf file (like inputs.conf for example).  When you type a `[` character, all valid stanza for the current text file will be displayed.
+To enable stanza code-completion, simply create or open a Splunk Enterprise .conf file (like inputs.conf for example).  When you type a `[` character, all valid stanza for the current text file will be displayed.
 
 [[images/stanza.gif]]
 
