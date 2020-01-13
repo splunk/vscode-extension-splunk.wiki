@@ -1,4 +1,4 @@
-The Visual Studio Code Extension for Splunk helps developers create, test, and debug Splunk Enterprise apps and add-ons as well as edit Splunk .conf files.
+The [Visual Studio Code Extension for Splunk](https://marketplace.visualstudio.com/items?itemName=Splunk.splunk) helps developers create, test, and debug [Splunk Enterprise](https://splunk.com) apps and add-ons as well as edit Splunk .conf files.
 
 Use the navigation menu to explore all the features in this integration.
 
