@@ -24,7 +24,6 @@ The following is an example for a custom search command:
 
     from splunklib.searchcommands import dispatch, GeneratingCommand, Configuration, Option, validators
 
-Visual Studio Code will provide IntelliSense for the SDK
 
 [[images/sdk-python-is.gif]]
 
