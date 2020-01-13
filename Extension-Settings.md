@@ -2,7 +2,7 @@ This extension introduces the following settings in Visual Studio Code:
 
 ## Spec File Settings
 * `File Path` (optional) - path to custom Splunk Enterprise .spec files
-    * The extension reads Splunk Enterprise .spec files to provide IntelliSense code-code completion and Linting.
+    * The extension reads Splunk Enterprise .spec files to provide IntelliSense code-completion and Linting.
     * Copies of Splunk Enterprise 7.3 and 8.0 .spec files are shipped with the extension.
 * `File Version` - this setting is ignored if a Spec File Path is provided.
 * `Trim Equal Sign Whitespace` - when auto-completing settings, trim whitespace around the '=' sign. For example, key = value will become key=value.
