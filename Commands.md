@@ -12,15 +12,15 @@ Commands can be accessed via the Command palette.  Some commands are also availa
 
 # Extension Commands
 * `splunk.search.adhoc` - run an ad-hoc search. Results render in Splunk channel in the OUTPUT view tab.
-* `splunk.savedSearch.run` - runs a Splunk saved search. Results render in Splunk channel in the OUTPUT view tab.
-* `splunk.savedSearches.refresh` - requests Saved searches from the configured Splunk instance.
-* `splunk.new.modviz` - creates scaffolding for a Splunk custom visualization.
-* `splunk.new.command` - creates scaffolding for a Splunk custom search command.
+* `splunk.savedSearch.run` - runs a Splunk Enterprise saved search. Results render in Splunk channel in the OUTPUT view tab.
+* `splunk.savedSearches.refresh` - requests Saved searches from the configured Splunk Enterprise instance.
+* `splunk.new.modviz` - creates scaffolding for a Splunk Enterprise custom visualization.
+* `splunk.new.command` - creates scaffolding for a Splunk Enterprise custom search command.
 
 ## Running a Saved Search via the Command Palette
 
 ### Prerequisites
-* Configure the `Splunk REST URL` setting in Visual Studio Code.
+* Configure the `Splunk Enterprise REST URL` setting in Visual Studio Code.
 * Configure the `Token` setting in Visual Studio Code.
 
 For more information, refer the the [extension settings](https://github.com/splunk/vscode-extension-splunk/wiki/Extension-Settings) page.
@@ -36,7 +36,7 @@ For more information, refer the the [extension settings](https://github.com/splu
 ## Running a Saved Search via the Activity Bar
 
 ### Prerequisites
-* Configure the `Splunk REST URL` setting in Visual Studio Code
+* Configure the `Splunk Enterprise REST URL` setting in Visual Studio Code
 * Configure the `Token` setting in Visual Studio Code
 * `Enable Splunk Explorer` setting Visual Studio Code is enabled 
 
