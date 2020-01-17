@@ -4,11 +4,11 @@ Commands can be accessed via the Command palette.  Some commands are also availa
 
 ### Windows
 
-<kbd>Ctrl</kbd> + <kbd>P</kbd>
+<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>
 
 ### Mac
 
-<kbd>⌘</kbd> + <kbd>P</kbd> (Mac)
+<kbd>⌘</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd> (Mac)
 
 # Extension Commands
 * `splunk.search.adhoc` - run an ad-hoc search. Results render in Splunk channel in the OUTPUT view tab.
@@ -27,7 +27,7 @@ For more information, refer the the [extension settings](https://github.com/splu
 
 ### Procedure
 * Open the command palette
-* `>Splunk: Run Saved Search` + <kbd>Enter</kbd>
+* `Splunk: Run Saved Search` + <kbd>Enter</kbd>
 * Choose a saved search from the dropdown menu
 * Results will be written to the `OUTPUT` console
 
