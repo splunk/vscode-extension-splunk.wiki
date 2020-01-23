@@ -6,7 +6,7 @@ To enable stanza code completion, simply create or open a Splunk Enterprise .con
 [[images/stanza.gif]]
 
 ## Setting Completion
-To enable setting code completion, start typing text on a line under a stanza or press <kbd>Ctrl<kbd> + <kbd>Spacebar<kbd> to display available settings for the current stanza.  Documentation about these settings will also be displayed.
+To enable setting code completion, start typing text on a line under a stanza or press <kbd>Ctrl</kbd> + <kbd>Spacebar</kbd> to display available settings for the current stanza.  Documentation about these settings will also be displayed.
 
 [[images/setting.gif]]
 
