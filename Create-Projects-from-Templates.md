@@ -1,23 +1,23 @@
-This extension includes commands to create project template scaffolding.  Everything is set up for you automatically (including any post-build scripts) so you can get to creating easily.
+The Visual Studio Extension for Splunk includes commands to create project template scaffolding.  Everything is set up for you automatically (including any post-build scripts) so you can start coding easily.
 
 # Create a Custom Visualization
 
-* Open the Command palette
-* Type `>Splunk: New Custom Visualization`
-* Select a destination for the visualization
-* Select a name for the visualization
-* A new Visual Studio Code instance will open with the `visualization_source.js` file opened.  This file is where the bulk of the Custom Visualization code will go.
-* The online Splunk documentation window will also open for further information on Custom Visualizations
+1. Open the Command palette.
+1. Type `>Splunk: New Custom Visualization`.
+1. Select a destination for the visualization.
+1. Select a name for the visualization.
+
+A new Visual Studio Code instance runs with  `visualization_source.js` file opened.  This file is where most Custom Visualization code goes. Splunk documentation also opens for more information on Custom Visualizations.
 
 [[images/custom_viz.gif]]
 
 # Create a Custom Search Command
 
-* Open the Command palette
-* Type `>Splunk: New Custom Command`
-* Select a destination for the visualization
-* Select a name for the command app
-* A new Visual Studio Code instance will open with the app folder opened
-* The online Splunk documentation window will also open for further information on Custom Search Commands
+1. Open the Command palette.
+1. Type `>Splunk: New Custom Command`.
+1. Select a destination for the visualization.
+1. Select a name for the command app.
+
+A new Visual Studio Code instance runs with the app folder opened. Splunk documentation also opens for more information on Custom Search Commands.
 
 [[images/custom_command.gif]]
