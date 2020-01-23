@@ -16,7 +16,7 @@ This extension introduces the following settings in Visual Studio Code:
 * `Enable Splunk Enterprise Explorer` - toggles visibility of the Splunk Enterprise Explorer view container in the activity bar.
 
 ## Reports
-* `Splunk Enterprise Search Head URL` - the URL of the Splunk Enterprise Search Head or Search Head Cluster.  This URL displays display embedded reports in Visual Studio Code.
+* `Splunk Enterprise Search Head URL` - the URL of the Splunk Enterprise Search Head or Search Head Cluster.  This URL displays embedded reports in Visual Studio Code.
 * `View Refresh Interval` - the interval for refreshing embedded report views, in seconds. 
 
 ## Search
