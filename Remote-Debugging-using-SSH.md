@@ -5,6 +5,7 @@ Local Machine:
 
 * [Microsoft Visual Studio Code](https://code.visualstudio.com/)
 * [Visual Studio Code Splunk Extension](https://marketplace.visualstudio.com/items?itemName=Splunk.splunk)
+* [Visual Studio Code Remote - SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)
 
 Remote Machine:
 
