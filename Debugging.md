@@ -58,18 +58,19 @@ The debugger can be configured for an app by creating a new file with the name d
 **Important:** enabling debugging can delay execution and introduce artificial latency. For production, either remove debug code or disable debugging options.
 
 ## Starting the Visual Studio Code Debugger
-Visual Studio Code attaches to your modified code using a debug configuration created by the supported add-on. This configuration is named "Splunk Enterprise: Python Debugger".
+Visual Studio Code attaches to your modified code using a debug configuration created by the supporting add-on. This configuration is named "Splunk Enterprise: Python Debugger".
 
-### Step 1 - open your Splunk Enterprise folder in Visual Studio Code
-Open the folder for Visual Studio Code to read the debug configuration created by the supporting add-on.
+### Step 1 - open your Splunk Enterprise application folder in Visual Studio Code
 After launching Visual Studio Code, choose Open folder...
 
 [[images/vscode-open-folder.png]]
 
+Select the root folder of your Splunk Enterprise application.  This will typically be located in `$SPLUNK_HOME/etc/apps/`.  For example, to debug a modular input in an application named `myapp`, open the folder `$SPLUNK_HOME/etc/apps/myapp`.
+
 ### Step 2 – start the debugger
 Once your Python code is running:
 
-1. Select Debug and Run from the Visual Studio Code side bar.
+1. Select Run and Debug from the Visual Studio Code side bar.
 1. Choose the "Splunk Enterprise: Python Debugger" configuration.
 1. Click the Start button.
 
