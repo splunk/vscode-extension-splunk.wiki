@@ -1,5 +1,6 @@
 #### [[Home]] 
 * [[Extension Settings]]
+* [[Splunk Notebooks]]
 * [[Commands]]
 * [[Working with .conf files]]
 * [[Debugging]]
