@@ -27,7 +27,7 @@ SPL2™ notebooks are recognized using either of these filename conventions:
 
 - Create a "New Token" after Enabling Token Authentication and give an audience (for example "vscode") and copy that token into VSCode Settings under Splunk > Commands: Token
 
-[[images/spl_notebooks/Splunk_Token_new.png]]
+[[images/spl_notebooks/Splunk_Token_New.png]]
 
 **NOTE**: The token value can only be read when it is first created so keep this value in case you need it again, you will copy it from this screen after it has been created: 
 
