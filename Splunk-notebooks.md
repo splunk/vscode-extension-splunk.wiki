@@ -1,4 +1,4 @@
-Splunk Notebooks provide the ability to author SPL Notes, execute SPL Notes as search jobs, and view results.
+Splunk notebooks provide the ability to author SPL notes, execute SPL notes as search jobs, and view results.
 
 To get started:
 * Configure the following two [Extension Settings](https://github.com/splunk/vscode-extension-splunk/wiki/Extension-Settings):
@@ -8,8 +8,8 @@ To get started:
 
 [[images/spl_notebooks/SPL_Notebook.gif]]
 
-## Preview: SPL2™ in Enterprise Notebook Support
-For those with access to the SPL2™ in Enterprise Preview the [Visual Studio Code Extension for Splunk Enterprise](https://marketplace.visualstudio.com/items?itemName=Splunk.splunk) now provides support for SPL2™ Notebooks.
+## Preview: SPL2™ in Enterprise notebook Support
+For those with access to the SPL2™ in Enterprise Preview the [Visual Studio Code Extension for Splunk Enterprise](https://marketplace.visualstudio.com/items?itemName=Splunk.splunk) now provides support for SPL2™ notebooks.
 
 SPL2™ notebooks are recognized using either of these filename conventions:
 * Any file with the `.spl2nb` extension
@@ -36,7 +36,7 @@ SPL2™ notebooks are recognized using either of these filename conventions:
 ### Open SPL2™ compatible file
 The SPL2™ features of the VSCode Extension are activated when either of the following file types are opened within VSCode: any modules.json file or any file with the .spl2nb extension.
 1. Open a blank file in VSCode matching modules.json or *.spl2nb
-2. You should see a Notebook style editor similar to below, click + Code to add an SPL2™ Code Cell:
+2. You should see a notebook style editor similar to below, click + Code to add an SPL2™ Code Cell:
 
 [[images/spl_notebooks/SPL_Notebook_Codeblock.png]]
 
